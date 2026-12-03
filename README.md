@@ -1,2 +1,21 @@
-# blooming-tulip
-Blooming Tulip &amp; Butterfly Animation — An interactive, single-file HTML5 Canvas animation where a tulip grows and blooms automatically on launch, lets you smoothly switch between White and Baby Pink petals, and features an iridescent 3D-flapping butterfly that trails behind your cursor with a shimmering sparkle path.
+Blooming Tulip & Butterfly Animation
+
+An interactive, self-contained HTML5 Canvas animation featuring a blooming tulip flower, smooth White and Baby Pink color switching, and an animated butterfly that trails behind your cursor.
+
+Overview
+
+Built with vanilla JavaScript and the HTML5 2D Canvas API, the scene opens with a full botanical growth sequence—from rising stem and unfurling leaves to layered chalice petals opening to reveal glowing stamens and dewdrops. Moving your pointer guides a 3D-flapping butterfly behind your cursor with a shimmering sparkle trail.
+
+Features
+Automatic Bloom Sequence: Plays on load with eased timing for stem growth, leaf unfurling, bud swelling, and multi-layered petal opening. Click Bloom Again at any time to replay the animation.
+White & Baby Pink Color Modes: Starts in White Tulip mode and smoothly interpolates petal gradients, ambient halo lighting, background tones, and butterfly wing colors when switched to Baby Pink.
+Cursor-Trailing Butterfly: Follows pointer movement with smooth lag behind your cursor's direction, velocity-reactive wing flapping (3D foreshortening), and a pixie-dust particle trail. When idle, the butterfly gently orbits the tulip in a figure-8 path.
+Responsive & Theme-Aware: High-DPI (devicePixelRatio) canvas scaling via ResizeObserver and adaptive light/dark palettes.
+Zero Build Setup: Runs directly in any modern browser from a single HTML file (tulip_animation.html).
+Getting Started
+Open tulip_animation.html in any modern web browser (Chrome, Edge, Firefox, or Safari).
+Watch the tulip grow and bloom automatically on launch.
+Use the top control bar to:
+Switch between White Tulip and Baby Pink.
+Click Bloom Again to restart the bloom sequence.
+Move your mouse or touch-drag across the canvas to guide the butterfly.
